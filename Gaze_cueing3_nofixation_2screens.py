@@ -15,7 +15,7 @@ import json
 # ==================== CONFIGURATION ====================
 
 # Misty Robot settings
-MISTY_IP = "192.168.1.33"
+MISTY_IP = "————————"
 MISTY_URL = f"http://{MISTY_IP}/api"
 
 # Image names on Misty - AGGIORNATE
