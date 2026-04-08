@@ -6,7 +6,7 @@ import random
 from collections import Counter
 from sklearn.cluster import KMeans
 
-MISTY_IP = "192.168.1.35"
+MISTY_IP = "————————"
 
 # ============================================
 # FACE RECOGNITION FUNCTIONS
